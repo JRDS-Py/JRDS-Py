@@ -75,9 +75,10 @@ RemBooks is an Android study application built with Kotlin, designed to help stu
 
 **Tech Stack:** Kotlin · Jetpack Compose · Material 3 · Room Database · Gemini AI
 
+Built as a personal Android development project exploring the intersection of mobile development, educational technology and artificial intelligence.
+
 [View Repository](https://github.com/JRDS-Py/RemBooks)
 
-Built as a personal Android development project exploring the intersection of mobile development, educational technology and artificial intelligence.
 ### 🎟️ AMPLIFIED
 **Event Ticketing & Entry Management Platform**
 
