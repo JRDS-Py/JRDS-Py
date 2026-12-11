@@ -59,6 +59,24 @@ An early-warning EV battery safety concept that combines multiple sensor inputs,
 
 [View Repository](https://github.com/JRDS-Py/VoltGuard)
 
+### 📚 RemBooks
+**AI-Powered Android Learning & Study Application**
+
+RemBooks is an Android study application built with Kotlin, designed to help students organise learning materials, create notes and study more effectively with AI-powered tools.
+
+**Features**
+- 📖 **Digital Library:** Organise study materials into books and chapters.
+- ✍️ **Smart Notes:** Create, edit and format study notes.
+- 🤖 **AI Study Partner:** Get AI-assisted explanations and research support.
+- 🧠 **Flashcards & Revision:** Review concepts and prepare for exams.
+- 🗺️ **Mind Maps:** Organise and visualise complex topics.
+- 📎 **Study Resources:** Work with documents, PDFs and images.
+- 🔊 **Audio Overviews:** Explore learning material through audio.
+
+**Tech Stack:** Kotlin · Jetpack Compose · Material 3 · Room Database · Gemini AI
+[View Repository](https://github.com/JRDS-Py/RemBooks)
+
+Built as a personal Android development project exploring the intersection of mobile development, educational technology and artificial intelligence.
 ### 🎟️ AMPLIFIED
 **Event Ticketing & Entry Management Platform**
 
