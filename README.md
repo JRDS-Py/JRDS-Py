@@ -22,7 +22,7 @@ I enjoy taking an idea, figuring out how it works, and turning it into something
 - 🤖 Exploring AI, TinyML, autonomous systems and operating-system development.
 - 🔌 Experimenting with microcontrollers, sensors, electronics and robotics.
 - 🧪 Interested in biotechnology, genetic engineering and bioinformatics.
-- 🏆 Participated in Model United Nations, including ILMUNC and Oxford MUN.
+- 🏆 Participated in Model United Nations, including ILMUNC.
 - 🌱 Learning by building, testing, debugging and improving.
 
 ## 🛠️ Tech Stack
